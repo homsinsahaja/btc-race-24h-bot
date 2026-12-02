@@ -1,8 +1,8 @@
 # SlowTrend — cbBTC 24h race bot
 
 [![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
-[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/homsinsahaja/slowtrend/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
-[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/homsinsahaja/slowtrend/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/homsinsahaja/btc-race-24h-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/homsinsahaja/btc-race-24h-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 An entry in [make.fun's "Race a BTC trading bot live for 24 hours" bounty](https://make.fun/bounty/btc-race-24h-20261201-1800) — a program that trades Coinbase Wrapped BTC (cbBTC) against USDC minute by minute on real on-chain prices from its Orca Whirlpool on Solana. Paper money only: nothing is traded for real. The bot starts with $1,000, and the 50 highest net PnLs on the 24-hour race window share $100.
 
